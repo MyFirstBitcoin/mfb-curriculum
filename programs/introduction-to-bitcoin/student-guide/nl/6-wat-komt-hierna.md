@@ -1,4 +1,4 @@
-# Wat komt hierna?
+# Wat komt er daarna?
 
 ###### Geld hangt af van regels en vertrouwen
 
@@ -6,11 +6,11 @@ Fiatgeld maakt betalingen gemakkelijk, maar de hoeveelheid en de regels ervan wo
 
 ###### Bitcoin biedt andere regels
 
-Sinds 2009 biedt Bitcoin geld met een openbare, beperkte hoeveelheid, toegankelijk voor iedereen, dat gecontroleerd kan worden in plaats van dat u het moet vertrouwen. Het brengt ook nadelen met zich mee: prijsschommelingen, onherroepelijke fouten en persoonlijke verantwoordelijkheid.
+Sinds 2009 biedt Bitcoin geld met een openbare, beperkte hoeveelheid, toegankelijk voor iedereen, dat gecontroleerd kan worden in plaats van dat je het moet vertrouwen. Het brengt ook nadelen met zich mee: prijsschommelingen, onherroepelijke fouten en persoonlijke verantwoordelijkheid.
 
 ###### Veiligheid staat voorop
 
-Leer eerst, begin klein en controleer alles. Deel nooit uw seed phrase. U hoeft niet alles tegelijk te doen: één veilige volgende stap is genoeg.
+Leer eerst, begin klein en controleer alles. Deel nooit jouw herstelzin (seed phrase). U hoeft niet alles tegelijk te doen: één veilige volgende stap is genoeg.
 
 ###### Dit is pas het begin
 

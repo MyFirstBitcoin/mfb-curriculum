@@ -37,11 +37,11 @@ Niet het verdienen, niet het uitgeven, maar nadenken over wat het is en hoe het 
 * Wat maakt iets tot geld?
 * Wie kan het geld dat u gebruikt creëren of controleren?
 * Waarom heeft het geld dat u gebruikt waarde?
-* Kunt u met uw geld nog evenveel kopen als vroeger?
+* Kunt je met uw geld nog evenveel kopen als vroeger?
 
 
 <!-- card: callout -->
-> **Bewaar uw antwoorden**
+> **Bewaar je antwoorden**
 >
 > Schrijf bij elke vraag een kort antwoord op. U komt er aan het einde op terug.
 
@@ -56,7 +56,7 @@ Niet het verdienen, niet het uitgeven, maar nadenken over wat het is en hoe het 
 * **Feit:** "Dit biljet wordt geaccepteerd voor het betalen van belastingen." Dit kan worden gecontroleerd.
 * **Mening:** "Dit is de beste vorm van geld." Hiervoor zijn criteria en bewijs nodig.
 
-Deze gids is uitsluitend bedoeld voor educatieve doeleinden. Hij biedt geen financieel, beleggings-, juridisch of fiscaal advies en zegt u niet dat u iets moet kopen, verkopen of aanhouden.
+Deze gids is uitsluitend bedoeld voor educatieve doeleinden. Hij biedt geen financieel, beleggings-, juridisch of fiscaal advies en zegt je niet dat je iets moet kopen, verkopen of aanhouden.
 
 <!-- notes: Hanteer dit onderscheid gedurende de hele sessie. Wanneer er een bewering naar voren komt, vraag dan: kunnen we dit controleren, of zijn er criteria en bewijs voor nodig? -->
 

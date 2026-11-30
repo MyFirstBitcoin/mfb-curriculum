@@ -2,7 +2,7 @@
 
 **Geld is een middel om te ruilen.**
 
-Niemand wil geld om het geld zelf. We willen het om wat we ermee kunnen kopen. Een bankbiljet is slechts een stuk papier. Wat het nuttig maakt, is dat andere mensen het accepteren in ruil voor dingen die we echt willen hebben, omdat zij verwachten dat anderen het later ook zullen accepteren.
+Niemand wil geld om het geld zelf. We willen het om wat we ermee kunnen kopen. Een bankbiljet is slechts een stukje papier. Wat het nuttig maakt, is dat andere mensen het accepteren in ruil voor dingen die we echt willen hebben, omdat zij verwachten dat anderen het later ook zullen accepteren.
 
 Dat is wat geld onderscheidt van ruilhandel.
 

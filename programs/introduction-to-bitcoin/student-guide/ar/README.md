@@ -12,9 +12,9 @@ introduction, learning objectives, or notes for educators.
 | Module | Number | Section |
 |--------|--------|---------|
 |  |  | [لماذا يُعدّ المال مهمًا؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/1.md) |
-|  |  | [ما هو المال؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/2.md) |
+|  |  | [ما المال؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/2.md) |
 |  |  | [ما الخلل في نقودنا؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/3.md) |
-|  |  | [ما هي بيتكوين؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/4.md) |
-|  |  | [كيف تستخدمون بيتكوين؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/5.md) |
-|  |  | [ما التالي؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/6.md) |
+|  |  | [ما هي البيتكوين؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/4.md) |
+|  |  | [كيف تستخدمون البيتكوين؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/5.md) |
+|  |  | [ما الخطوة التالية؟](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/ar/6.md) |
 <!-- mfb:structure:end -->

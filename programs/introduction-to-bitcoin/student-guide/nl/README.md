@@ -15,6 +15,6 @@ introduction, learning objectives, or notes for educators.
 |  |  | [Wat is geld?](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/nl/2-wat-is-geld.md) |
 |  |  | [Wat is er mis met ons geld?](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/nl/3-wat-is-er-mis-met-ons-geld.md) |
 |  |  | [Wat is Bitcoin?](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/nl/4-wat-is-bitcoin.md) |
-|  |  | [Hoe gebruikt u Bitcoin?](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/nl/5-hoe-gebruikt-u-bitcoin.md) |
-|  |  | [Wat komt hierna?](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/nl/6-wat-komt-hierna.md) |
+|  |  | [Hoe gebruik je Bitcoin?](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/nl/5-hoe-gebruikt-u-bitcoin.md) |
+|  |  | [Wat komt er daarna?](https://github.com/MyFirstBitcoin/mfb-curriculum/blob/main/programs/introduction-to-bitcoin/student-guide/nl/6-wat-komt-hierna.md) |
 <!-- mfb:structure:end -->

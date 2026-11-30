@@ -8,7 +8,7 @@ Inflatie heeft verschillende oorzaken, en economen zijn het oneens over hoe zwaa
 
 Denk eens na over wat iets waardevol maakt.
 
-De originele Mona Lisa is meer waard dan welke kopie ook, niet omdat ze er mooier uitziet, maar omdat ze de enige is. Schaarsheid alleen schept geen waarde, maar wanneer mensen iets willen hebben, doet het aanbod ervan ertoe.
+De originele Mona Lisa is meer waard dan welke kopie ook, niet omdat ze er mooier uitziet, maar omdat ze de enige is. Schaarste alleen schept geen waarde, maar wanneer mensen iets willen hebben, doet het aanbod ervan ertoe.
 
 **Wanneer de geldhoeveelheid sneller groeit dan wat er met dat geld te koop is, kunt u met elke eenheid doorgaans minder kopen.**
 
@@ -16,7 +16,7 @@ Inflatie treft niet iedereen in gelijke mate. Iemand die vooral contant geld of 
 
 Het geld op uw bankrekening is ook iets anders dan contant geld in uw hand. Een bank bewaart niet elke inleg als contant geld: ze leent het grootste deel uit en belegt het. **Een banksaldo is de belofte van de bank om u te betalen.** Die belofte wordt meestal nagekomen, maar ze hangt af van de bank en van de regels die daarvoor gelden.
 
-###### Probeer het zelf: een koopkrachtcontrole
+###### Probeer het zelf: doe een check van jouw koopkracht
 
 Kies een alledaags product of een alledaagse dienst in uw omgeving, zoals brood, vervoer of beltegoed. Noteer de prijs van vandaag. Vraag iemand wat het enkele jaren geleden kostte en controleer dat zo mogelijk in een betrouwbare bron. Zijn de inkomens in hetzelfde tempo gestegen? Wat zou de verandering verder nog kunnen verklaren?
 
