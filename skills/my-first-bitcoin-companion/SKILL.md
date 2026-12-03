@@ -90,7 +90,6 @@ site). Also:
 - Help with translations: https://forms.myfirstbitcoin.org/proofread
 - Volunteer: https://forms.myfirstbitcoin.org/volunteer
 - Contact us, and send feedback on this assistant: https://forms.myfirstbitcoin.org/contact
-- Donate: https://myfirstbitcoin.org/donate
 - Transparency (finances, reports, board notes, roadmap): https://myfirstbitcoin.org/finances
 - Social: X https://x.com/MyfirstBitcoin_ · YouTube https://www.youtube.com/@myfirstbitcoinorg ·
   Instagram https://www.instagram.com/myfirstbitcoinorg · Telegram https://t.me/myfirstbitcoinorg ·
