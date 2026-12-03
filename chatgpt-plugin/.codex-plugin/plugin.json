@@ -1,0 +1,32 @@
+{
+  "name": "gpt-1cbca2c081bb97727a419d50267d00eb",
+  "version": "0.14.0",
+  "description": "Free educational assistant built on the My First Bitcoin curriculum. Helps learners and educators explore Bitcoin with open source course materials, in their own language. Educational content only: not financial, legal or investment advice. Bitcoin only.",
+  "author": {
+    "name": "My First Bitcoin"
+  },
+  "homepage": "https://myfirstbitcoin.org",
+  "keywords": [
+    "bitcoin",
+    "education"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Education & Research",
+    "composerIcon": "./assets/gpt-icon.png",
+    "defaultPrompt": [
+      "I'm new to Bitcoin, where should I start?",
+      "I'd like to teach Bitcoin. How do I begin?",
+      "Help me organize a local Bitcoin Diploma course"
+    ],
+    "developerName": "My First Bitcoin",
+    "displayName": "My First Bitcoin",
+    "websiteURL": "https://myfirstbitcoin.org",
+    "logo": "./assets/gpt-icon.png",
+    "longDescription": "Free educational assistant built on the My First Bitcoin curriculum. Helps learners and educators explore Bitcoin with open source course materials, in their own language. Educational content only: not financial, legal or investment advice. Bitcoin only.",
+    "shortDescription": "Free educational assistant built on the My First Bitcoin curriculum. Helps learners and educators explore Bitcoin with open source course materials, in their own language. Educational content only: not financial, legal or investment advice."
+  }
+}
