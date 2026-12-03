@@ -1,9 +1,10 @@
 {
   "name": "gpt-1cbca2c081bb97727a419d50267d00eb",
-  "version": "0.14.0",
+  "version": "1.0.0",
   "description": "Free educational assistant built on the My First Bitcoin curriculum. Helps learners and educators explore Bitcoin with open source course materials, in their own language. Educational content only: not financial, legal or investment advice. Bitcoin only.",
   "author": {
-    "name": "My First Bitcoin"
+    "name": "My First Bitcoin",
+    "url": "https://myfirstbitcoin.org"
   },
   "homepage": "https://myfirstbitcoin.org",
   "keywords": [
@@ -27,6 +28,9 @@
     "websiteURL": "https://myfirstbitcoin.org",
     "logo": "./assets/gpt-icon.png",
     "longDescription": "Free educational assistant built on the My First Bitcoin curriculum. Helps learners and educators explore Bitcoin with open source course materials, in their own language. Educational content only: not financial, legal or investment advice. Bitcoin only.",
-    "shortDescription": "Free educational assistant built on the My First Bitcoin curriculum. Helps learners and educators explore Bitcoin with open source course materials, in their own language. Educational content only: not financial, legal or investment advice."
+    "shortDescription": "Learn and teach Bitcoin",
+    "supportURL": "https://forms.myfirstbitcoin.org/contact",
+    "privacyPolicyURL": "https://myfirstbitcoin.org/privacy",
+    "brandColor": "#5E378E"
   }
 }

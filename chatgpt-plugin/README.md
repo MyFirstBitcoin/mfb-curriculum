@@ -30,4 +30,21 @@ Whether your ChatGPT plan lets you upload a plugin is decided by OpenAI and, in 
 - To publish a new version of My First Bitcoin's own plugin, raise `version` in both `plugin.json` files, build,
   then use **Upload new version** on the plugin's edit page.
 
+## Submit to ChatGPT's public plugin directory
+
+A plugin shared in a ChatGPT workspace stays inside it. To reach everyone, it goes through OpenAI's review
+(https://developers.openai.com/plugins/deploy/submission):
+
+1. On https://platform.openai.com, an owner of the My First Bitcoin organization verifies it as a business
+   (organization settings), so the plugin is published under the My First Bitcoin name.
+2. Plugins, **Upload new or existing plugin**, choose the ZIP from `build.sh`, then fix any automated findings.
+   The skill scan can take up to 2 hours.
+3. **Submit for review**, complete the policy attestations, and wait for OpenAI's email. Once approved,
+   **Publish plugin**.
+
+Limits the manifests already meet (OpenAI rejects a ZIP that breaks them): display name 30 characters, short
+description 30, description 1,024, at most 3 starter prompts of 128 characters with no `@` mention, square
+logo and icon. Keep the plugin `name` unchanged between versions: an update with another name is refused.
+The plugin name plus the skill name must stay within 64 characters (63 today), so do not rename the skill.
+
 Feedback: https://forms.myfirstbitcoin.org/contact
