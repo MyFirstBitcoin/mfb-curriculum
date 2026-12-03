@@ -1,7 +1,7 @@
 # Skills
 
 Ready-made assistants built on this curriculum, for people who use Claude. Free, CC BY-SA 4.0, like the rest of
-the repository.
+the repository. For ChatGPT, the same assistant is packaged as a plugin: see [chatgpt-plugin](../chatgpt-plugin/README.md).
 
 | Skill | What it does |
 |---|---|

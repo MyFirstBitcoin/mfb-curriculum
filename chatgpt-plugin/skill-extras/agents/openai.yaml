@@ -1,0 +1,4 @@
+interface:
+  default_prompt: I'm new to Bitcoin, where should I start?
+  display_name: My First Bitcoin
+  short_description: Learn and teach Bitcoin with the My First Bitcoin curriculum
